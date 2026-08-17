@@ -30,22 +30,8 @@
               "icon": "lucide-file",
               "title": "README"
             }
-          },
-          {
-            "id": "42bfc16b45c0b536",
-            "type": "leaf",
-            "state": {
-              "type": "bases",
-              "state": {
-                "file": "_task-notes/views/kanban-default.base",
-                "viewName": "Kanban Board"
-              },
-              "icon": "tasknotes-simple",
-              "title": "kanban-default"
-            }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -191,9 +177,23 @@
       "tasknotes:Open Pomodoro timer": false
     }
   },
-  "active": "e8872234150a6fe4",
+  "active": "c728a2863fe238f9",
   "lastOpenFiles": [
     "_task-notes/views/kanban-default.base",
+    "_templates/callouts/warning.md",
+    "_templates/callouts/todo.md",
+    "_templates/callouts/success.md",
+    "_templates/callouts/tip.md",
+    "_templates/callouts/quote.md",
+    "_templates/callouts/note.md",
+    "_templates/callouts/question.md",
+    "_templates/callouts/info.md",
+    "_templates/callouts/failure.md",
+    "_templates/callouts/example.md",
+    "_templates/callouts/bug.md",
+    "_templates/callouts/danger.md",
+    "_templates/callouts/abstract.md",
+    "_templates/callouts",
     "README.md",
     "Excalidraw/Drawing 2026-08-17 21.41.23.excalidraw.md",
     "Excalidraw",
@@ -207,7 +207,6 @@
     "_task-notes/tasks/Untitled.canvas",
     "TaskNotes/Views/kanban-default.base",
     "TaskNotes/Views",
-    "TaskNotes",
     "roadmap.md",
     "Untitled 2.canvas",
     "Untitled 1.canvas",
@@ -219,19 +218,6 @@
     "2026-05-14.md",
     "2026-08-11.md",
     "Excalidraw/Drawing 2026-08-11 22.10.49.excalidraw.md",
-    "obsidian/test.md",
-    "obsidian/Untitled 2.md",
-    "obsidian/001_Introduction.md",
-    "Excalidraw/Untitled Kanban.md",
-    "Excalidraw/Drawing 2026-05-14 22.53.43.excalidraw.md",
-    "obsidian/CMake.md",
-    "2026-04-09.md",
-    "obsidian/Tasks.md",
-    "obsidian/Untitled.md",
-    "Excalidraw/Drawing 2026-05-14 13.39.30.excalidraw.md",
-    "_templates/callouts/Untitled.md",
-    "_templates/New Note.md",
-    "_templates/Tip Callout.md",
-    "obsidian/Untitled 3.md"
+    "obsidian/test.md"
   ]
 }
