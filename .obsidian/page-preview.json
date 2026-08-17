@@ -1,0 +1,8 @@
+{
+  "kanban-plugin": true,
+  "preview": false,
+  "tab-header": true,
+  "graph": true,
+  "bases": true,
+  "outline": true
+}

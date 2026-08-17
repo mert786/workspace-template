@@ -1,0 +1,237 @@
+{
+  "main": {
+    "id": "5fe3619a72d10734",
+    "type": "split",
+    "children": [
+      {
+        "id": "e6eefdbffb2cd978",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c728a2863fe238f9",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "README.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "README"
+            }
+          },
+          {
+            "id": "42bfc16b45c0b536",
+            "type": "leaf",
+            "state": {
+              "type": "bases",
+              "state": {
+                "file": "_task-notes/views/kanban-default.base",
+                "viewName": "Kanban Board"
+              },
+              "icon": "tasknotes-simple",
+              "title": "kanban-default"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "860207fc5cd4c528",
+    "type": "split",
+    "children": [
+      {
+        "id": "c2c181cdfa8ad70d",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e21088b92d17358a",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "e8872234150a6fe4",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "horizontal",
+    "width": 241.10000610351562
+  },
+  "right": {
+    "id": "b4ecae22749b1056",
+    "type": "split",
+    "children": [
+      {
+        "id": "7b2e4615f672b0e6",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "938c09202ef85c28",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "780123b05f61dcc6",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "024acec9ac3b81af",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "_task-notes/tasks/Hallo ich bin ein titel.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          },
+          {
+            "id": "45ff4cb7daf77363",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 301.9000244140625,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "graph:Open graph view": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": true,
+      "canvas:Create new canvas": true,
+      "obsidian-excalidraw-plugin:New drawing": false,
+      "tasknotes:Open mini calendar view": false,
+      "tasknotes:Open calendar view": false,
+      "tasknotes:Open tasks view": false,
+      "tasknotes:Open agenda view": false,
+      "tasknotes:Open Kanban board": false,
+      "tasknotes:Create new task": false,
+      "tasknotes:Open Pomodoro statistics": false,
+      "tasknotes:Open Pomodoro timer": false
+    }
+  },
+  "active": "e8872234150a6fe4",
+  "lastOpenFiles": [
+    "_task-notes/views/kanban-default.base",
+    "README.md",
+    "Excalidraw/Drawing 2026-08-17 21.41.23.excalidraw.md",
+    "Excalidraw",
+    "Excalidraw/Untitled.base",
+    "_task-notes/archive",
+    "Excalidraw/Drawing 2026-08-17 21.20.20.excalidraw.md",
+    "_task-notes/views/calendar-default.base",
+    "_task-notes/views/tasks-default.base",
+    "_task-notes/views/agenda-default.base",
+    "_task-notes/archive/Hallo ich bin ein titel.md",
+    "_task-notes/tasks/Untitled.canvas",
+    "TaskNotes/Views/kanban-default.base",
+    "TaskNotes/Views",
+    "TaskNotes",
+    "roadmap.md",
+    "Untitled 2.canvas",
+    "Untitled 1.canvas",
+    "Untitled.canvas",
+    "TaskNotes/Tasks/Hallo welt.md",
+    "TaskNotes/Start Here.md",
+    "obsidian/to-learn.md",
+    "TaskNotes/Views/Untitled.canvas",
+    "2026-05-14.md",
+    "2026-08-11.md",
+    "Excalidraw/Drawing 2026-08-11 22.10.49.excalidraw.md",
+    "obsidian/test.md",
+    "obsidian/Untitled 2.md",
+    "obsidian/001_Introduction.md",
+    "Excalidraw/Untitled Kanban.md",
+    "Excalidraw/Drawing 2026-05-14 22.53.43.excalidraw.md",
+    "obsidian/CMake.md",
+    "2026-04-09.md",
+    "obsidian/Tasks.md",
+    "obsidian/Untitled.md",
+    "Excalidraw/Drawing 2026-05-14 13.39.30.excalidraw.md",
+    "_templates/callouts/Untitled.md",
+    "_templates/New Note.md",
+    "_templates/Tip Callout.md",
+    "obsidian/Untitled 3.md"
+  ]
+}
