@@ -1,0 +1,12 @@
+# Large files – backed up to the NAS, not to GitHub
+_library/*
+_documents/*
+!_library/README.md
+!_documents/README.md
+
+# Obsidian per-device state
+.obsidian/workspace*.json
+.trash/
+
+# Claude Code local settings
+.claude/settings.local.json

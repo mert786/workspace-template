@@ -1,0 +1,16 @@
+# Run `flutter create` first; this file replaces the generated one – see STYLE.md
+include: package:flutter_lints/flutter.yaml
+
+linter:
+  rules:
+    - prefer_single_quotes
+    - prefer_const_constructors
+    - prefer_final_locals
+    - always_declare_return_types
+    - directives_ordering
+    - require_trailing_commas
+
+analyzer:
+  exclude:
+    - "**/*.g.dart"
+    - "**/*.freezed.dart"

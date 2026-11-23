@@ -69,3 +69,5 @@ views:
       calendarView: timeGridWeek
       customDayCount: 3
       firstDay: 1
+  - type: cards
+    name: View

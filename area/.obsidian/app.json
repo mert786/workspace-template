@@ -6,7 +6,7 @@
     "margin": "0",
     "downscalePercent": 100
   },
-  "attachmentFolderPath": "Attachments",
+  "attachmentFolderPath": "_attachments",
   "newFileLocation": "current",
   "promptDelete": false,
   "showInlineTitle": false,
@@ -16,5 +16,8 @@
   "showLineNumber": true,
   "showIndentGuide": true,
   "rightToLeft": false,
-  "showUnsupportedFiles": true
+  "showUnsupportedFiles": true,
+  "useTab": false,
+  "tabSize": 2,
+  "newLinkFormat": "shortest"
 }

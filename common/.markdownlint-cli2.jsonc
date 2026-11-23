@@ -1,0 +1,33 @@
+// Markdown rules – keep in sync with STYLE.md and the Obsidian Linter settings
+{
+  "config": {
+    "default": true,
+    "MD003": { "style": "atx" },              // headings with #
+    "MD004": { "style": "dash" },             // lists with -
+    "MD007": { "indent": 2 },                 // nested lists: 2 spaces
+    "MD012": { "maximum": 1 },                // max. one blank line
+    "MD013": false,                           // no line length limit (no hard wraps)
+    "MD018": false,                           // allow #tags at line start (Obsidian)
+    "MD024": { "siblings_only": true },       // same heading allowed in different sections
+    "MD025": { "level": 1, "front_matter_title": "" },
+    "MD026": false,                           // headings may end with ":" or "?"
+    "MD029": { "style": "ordered" },          // 1. 2. 3.
+    "MD033": false,                           // inline HTML allowed
+    "MD034": false,                           // bare URLs allowed
+    "MD036": false,                           // bold lines used as pseudo-headings in scripts
+    "MD041": false,                           // first line may be frontmatter or text
+    "MD045": false,                           // ![[embeds]] have no alt text
+    "MD046": { "style": "fenced" },
+    "MD048": { "style": "backtick" },
+    "MD049": { "style": "asterisk" },         // *italic*
+    "MD050": { "style": "asterisk" }          // **bold**
+  },
+  "ignores": [
+    "**/.obsidian/**",
+    "**/_task-notes/**",
+    "**/_library/**",
+    "**/_documents/**",
+    "**/node_modules/**",
+    "**/build/**"
+  ]
+}

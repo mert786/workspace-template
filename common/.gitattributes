@@ -1,0 +1,10 @@
+# Normalize line endings to LF in the repo (Windows checkouts stay LF too)
+* text=auto eol=lf
+
+*.pdf  binary
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.docx binary
+*.pptx binary
+*.xlsx binary

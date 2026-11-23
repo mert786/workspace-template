@@ -501,5 +501,6 @@
   },
   "lastPomodoroDate": "2026-08-16",
   "pomodoroHistory": [],
-  "autoArchiveQueue": []
+  "autoArchiveQueue": [],
+  "lastNotifiedReleaseVersion": "4.18.0"
 }
