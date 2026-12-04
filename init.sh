@@ -1,18 +1,19 @@
 #!/usr/bin/env bash
-# workspace-template – set up new areas and projects with the shared standards.
+# workspace-template – set up a workspace, its hub areas and projects with the shared standards.
 #
 # Usage:
-#   ./init.sh area    <path> <de|en> [tech|din|orga]   new Obsidian area
-#   ./init.sh project <path> <cpp|python|flutter|generic>  new code project
-#   ./init.sh update  <path>                           refresh shared configs (.editorconfig, markdownlint, …)
+#   ./init.sh workspace <path>                             new workspace skeleton (hub/, projects/, tools/, tmp/)
+#   ./init.sh area      <path> <de|en> [tech|din|orga]     new area in hub/ (opened with Obsidian)
+#   ./init.sh project   <path> <cpp|python|flutter|generic> new code project
+#   ./init.sh update    <path>                             push shared configs + Obsidian settings to an existing area/project
 #
-# Existing files are never overwritten – except by `update`, which only touches the files in common/.
+# Existing files are never overwritten – except by `update` (shared configs and Obsidian settings only, never notes).
 set -euo pipefail
 
 TPL="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 
 die() { echo "Error: $*" >&2; exit 1; }
-usage() { sed -n '2,9p' "$0" | sed 's/^# \{0,1\}//'; exit 1; }
+usage() { sed -n '2,10p' "$0" | sed 's/^# \{0,1\}//'; exit 1; }
 
 # copy without overwriting
 copy() { cp -rn "$1" "$2"; }
@@ -50,11 +51,11 @@ cmd_area() {
     [ -d "$TPL/templates/notes/$profile" ] || die "unknown profile: $profile"
     mkdir -p "$dest/_templates/notes"
     for f in "$TPL/templates/notes/$profile"/*; do copy "$f" "$dest/_templates/notes/"; done
+    [ -d "$TPL/templates/extra/$profile" ] && cp -rn "$TPL/templates/extra/$profile/." "$dest/"
   fi
 
   mkdir -p "$dest/_attachments"
-  local big="_library"; [ "$profile" = "orga" ] && big="_documents"
-  mkdir -p "$dest/$big"
+  [ "$profile" = "orga" ] && mkdir -p "$dest/_documents"
 
   if [ "$lang" = de ]; then
     set -- H_PURPOSE=Zweck H_YES="Gehört hierher" H_NO="Gehört nicht hierher" H_CONV=Konventionen \
@@ -101,16 +102,43 @@ cmd_project() {
 
   [ -d "$dest/.git" ] || git -C "$dest" init -q -b main
   echo "Project '$name' ($type) ready in $dest."
-  echo "Next: create the note areas/tech-stack/projects/$name.md and run 'pre-commit install' once."
+  echo "Next: create the note hub/tech-stack/projects/$name.md and run 'pre-commit install' once."
 }
+
+cmd_workspace() {
+  local dest="${1:-}"; [ -n "$dest" ] || usage
+  mkdir -p "$dest"
+  cp -rn "$TPL/workspace/." "$dest/"
+  copy_common "$dest"
+  [ -e "$dest/STYLE.md" ] || cp "$TPL/STYLE.md" "$dest/"
+  echo "Workspace ready in $dest. Next: ./init.sh area $dest/hub/<name> <de|en> [profile]"
+}
+
+# Obsidian files that are shared by all areas (plugin code + common settings).
+# Plugin data.json files are per-area state and are NOT synced – except the Linter rules.
+SHARED_OBSIDIAN=(app.json hotkeys.json community-plugins.json core-plugins.json appearance.json plugins/obsidian-linter/data.json)
 
 cmd_update() {
   local dest="${1:-}"; [ -d "$dest" ] || usage
   for f in "$TPL"/common/.[!.]*; do cp "$f" "$dest/"; done
-  echo "Shared configs updated in $dest."
+  if [ -d "$dest/.obsidian" ]; then
+    for f in "${SHARED_OBSIDIAN[@]}"; do
+      mkdir -p "$(dirname "$dest/.obsidian/$f")"; cp "$TPL/area/.obsidian/$f" "$dest/.obsidian/$f"
+    done
+    for p in "$TPL"/area/.obsidian/plugins/*/; do
+      local n; n="$(basename "$p")"; mkdir -p "$dest/.obsidian/plugins/$n"
+      for f in main.js manifest.json styles.css; do [ -e "$p$f" ] && cp "$p$f" "$dest/.obsidian/plugins/$n/"; done
+      [ -e "$dest/.obsidian/plugins/$n/data.json" ] || { [ -e "$p/data.json" ] && cp "$p/data.json" "$dest/.obsidian/plugins/$n/"; }
+    done
+    [ -e "$dest/.gitignore" ] && cp "$TPL/area/.gitignore" "$dest/.gitignore"
+    echo "Shared configs and Obsidian settings updated in $dest – restart Obsidian there."
+  else
+    echo "Shared configs updated in $dest."
+  fi
 }
 
 case "${1:-}" in
+  workspace) shift; cmd_workspace "$@" ;;
   area) shift; cmd_area "$@" ;;
   project) shift; cmd_project "$@" ;;
   update) shift; cmd_update "$@" ;;

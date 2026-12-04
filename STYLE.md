@@ -10,7 +10,7 @@ Tools enforce it automatically – this file explains the rules and where they a
 | Exactly **one** blank line between paragraphs, and before/after headings, lists, code blocks, tables and callouts | – |
 | Never two blank lines in a row | – |
 | Headings with `#`, one `#` heading per file, no skipped levels | `#` → `##` → `###` |
-| Bullet lists with `-`, nested lists indented by **2 spaces** | `- item` / `  - sub item` |
+| Bullet lists with `-`, nested lists indented by **2 areas** | `- item` / `  - sub item` |
 | Numbered lists counted up | `1.` `2.` `3.` |
 | *Italic* with `*`, **bold** with `**` | `*text*`, `**text**` |
 | Code blocks fenced with three backticks and a language | ` ```cpp ` |
@@ -28,6 +28,10 @@ Tools enforce it automatically – this file explains the rules and where they a
 - Folders: English, lowercase, kebab-case (`youth-meeting`, `property-tax`).
 - Note file names follow the language of the area; language versions end with ` (DE)` / ` (TR)`.
 - Documents: `YYYY-MM-DD_Description.pdf`.
+
+### Large files
+
+PDFs, books, recordings and slides sit next to their notes in a `_files/` subfolder of the topic (`lessons/<course>/_files/`, `books/cpp/_files/`). `_files/` and `media/` are git-ignored; video and audio are ignored everywhere. Personal documents: `self-orga/_documents/`.
 
 ### Learning cards
 
@@ -51,10 +55,10 @@ Used on purpose, but other tools may not understand it. If the workspace ever mo
 
 | Language | Formatter / linter | Config | Indent |
 |---|---|---|---|
-| C++ | clang-format, clang-tidy | `.clang-format`, `.clang-tidy` | 4 spaces, max. 100 columns |
-| Python | ruff | `pyproject.toml` | 4 spaces, max. 100 columns |
-| Dart / Flutter | `dart format`, flutter_lints | `analysis_options.yaml` | 2 spaces |
-| everything else | EditorConfig | `.editorconfig` | 2 spaces |
+| C++ | clang-format, clang-tidy | `.clang-format`, `.clang-tidy` | 4 areas, max. 100 columns |
+| Python | ruff | `pyproject.toml` | 4 areas, max. 100 columns |
+| Dart / Flutter | `dart format`, flutter_lints | `analysis_options.yaml` | 2 areas |
+| everything else | EditorConfig | `.editorconfig` | 2 areas |
 
 All code, comments, docs and commit messages in `projects/` are in English.
 
@@ -69,12 +73,12 @@ All code, comments, docs and commit messages in `projects/` are in English.
 
 ### Obsidian Linter settings
 
-*Linter* is preinstalled and preconfigured in every area (`.obsidian/plugins/obsidian-linter/data.json`, copied from the template). *Lint on save* is on. Ignored folders: `_task-notes`, `_templates`, `_library`, `_documents`.
+*Linter* is preinstalled and preconfigured in every area (`.obsidian/plugins/obsidian-linter/data.json`, copied from the template). *Lint on save* is on. Ignored folders: `_task-notes`, `_templates`, `_files`, `media`, `_documents`.
 
-Enabled rules: YAML array format and blank line after YAML · header increment, headings start at line start · `-` bullets, ascending numbered lists, `*` emphasis, `**` strong · one blank line around headings, paragraphs, blockquotes, code fences, tables, rules · no consecutive blank lines · no trailing spaces · newline at document end · clean-up on paste.
+Enabled rules: YAML array format and blank line after YAML · header increment, headings start at line start · `-` bullets, ascending numbered lists, `*` emphasis, `**` strong · one blank line around headings, paragraphs, blockquotes, code fences, tables, rules · no consecutive blank lines · no trailing areas · newline at document end · clean-up on paste.
 
 Deliberately off: capitalize headings (German), quote style (would break „…“), auto-correct (English only), YAML timestamps, file-name heading.
 
 Changing a rule: change it in the template (`area/.obsidian/plugins/obsidian-linter/data.json`) and copy the file to the areas.
 
-Editor (`.obsidian/app.json`): indent with 2 spaces, no tabs. Hotkeys (`.obsidian/hotkeys.json`): **F1** and **Ctrl+P** open the command palette.
+Editor (`.obsidian/app.json`): indent with 2 areas, no tabs. Hotkeys (`.obsidian/hotkeys.json`): **F1** and **Ctrl+P** open the command palette.

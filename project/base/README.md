@@ -10,4 +10,4 @@ TODO: build / run / test commands.
 
 ## Notes
 
-Devlog, decisions and lessons learned: `areas/tech-stack/projects/{{NAME}}.md`
+Devlog, decisions and lessons learned: `hub/tech-stack/projects/{{NAME}}.md`

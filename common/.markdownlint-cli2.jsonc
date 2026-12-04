@@ -25,7 +25,8 @@
   "ignores": [
     "**/.obsidian/**",
     "**/_task-notes/**",
-    "**/_library/**",
+    "**/_files/**",
+    "**/media/**",
     "**/_documents/**",
     "**/node_modules/**",
     "**/build/**"

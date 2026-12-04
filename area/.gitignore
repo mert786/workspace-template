@@ -1,8 +1,17 @@
-# Large files – backed up to the NAS, not to GitHub
-_library/*
+# Large files – stay next to their notes in a `_files/` folder, backed up to the NAS, not to GitHub
+_files/
+media/*
 _documents/*
-!_library/README.md
 !_documents/README.md
+!media/README.md
+
+# Safety net: video/audio never go to Git, wherever they are
+*.mp4
+*.mkv
+*.mov
+*.mp3
+*.m4a
+*.wav
 
 # Obsidian per-device state
 .obsidian/workspace*.json
