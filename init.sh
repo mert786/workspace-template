@@ -115,8 +115,8 @@ cmd_workspace() {
 }
 
 # Obsidian files that are shared by all areas (plugin code + common settings).
-# Plugin data.json files are per-area state and are NOT synced – except the Linter rules.
-SHARED_OBSIDIAN=(app.json hotkeys.json community-plugins.json core-plugins.json appearance.json plugins/obsidian-linter/data.json)
+# Plugin data.json files are per-area state and are NOT synced – except Linter rules and Git sync settings.
+SHARED_OBSIDIAN=(app.json hotkeys.json community-plugins.json core-plugins.json appearance.json plugins/obsidian-linter/data.json plugins/obsidian-git/data.json)
 
 cmd_update() {
   local dest="${1:-}"; [ -d "$dest" ] || usage

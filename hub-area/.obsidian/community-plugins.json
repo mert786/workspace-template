@@ -2,5 +2,6 @@
   "obsidian-excalidraw-plugin",
   "obsidian-plugin-toc",
   "tasknotes",
-  "obsidian-linter"
+  "obsidian-linter",
+  "obsidian-git"
 ]

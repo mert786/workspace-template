@@ -10,7 +10,7 @@ Everything needed to set up the workspace from scratch. Change a rule here once 
 | `STYLE.md` | The style guide – copied to the workspace root |
 | `workspace/` | Workspace skeleton: root `CLAUDE.md`, `README.md`, READMEs for `hub/`, `projects/`, `tools/`, `tmp/` |
 | `common/` | Configs every area and project gets: `.editorconfig`, `.gitattributes`, `.markdownlint-cli2.jsonc` |
-| `hub-area/` | Skeleton of a hub area: `.obsidian/` (plugins incl. Linter rules, hotkeys F1/Ctrl+P, editor settings), `_templates/`, `_task-notes/`, `.gitignore`, README and CLAUDE.md templates |
+| `hub-area/` | Skeleton of a hub area: `.obsidian/` (plugins incl. Linter rules, Obsidian Git sync every 10 min + pull on startup, hotkeys F1/Ctrl+P, editor settings), `_templates/`, `_task-notes/`, `.gitignore`, README and CLAUDE.md templates |
 | `templates/notes/` | Note templates per profile: `tech/` (EN), `din/` (DE), `orga/` (DE) |
 | `templates/extra/` | Extra files per profile – `orga/.claude/settings.json` blocks Claude from `_documents/` |
 | `project/base/` | Files every code project gets: README, CLAUDE.md, `.gitignore`, `.pre-commit-config.yaml` |
