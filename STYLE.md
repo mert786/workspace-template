@@ -79,6 +79,6 @@ Enabled rules: YAML array format and blank line after YAML · header increment, 
 
 Deliberately off: capitalize headings (German), quote style (would break „…“), auto-correct (English only), YAML timestamps, file-name heading.
 
-Changing a rule: change it in the template (`area/.obsidian/plugins/obsidian-linter/data.json`) and copy the file to the areas.
+Changing a rule: change it in the template (`hub-area/.obsidian/plugins/obsidian-linter/data.json`) and run `init.sh update` for each area.
 
 Editor (`.obsidian/app.json`): indent with 2 areas, no tabs. Hotkeys (`.obsidian/hotkeys.json`): **F1** and **Ctrl+P** open the command palette.

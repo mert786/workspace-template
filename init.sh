@@ -3,7 +3,7 @@
 #
 # Usage:
 #   ./init.sh workspace <path>                             new workspace skeleton (hub/, projects/, tools/, tmp/)
-#   ./init.sh area      <path> <de|en> [tech|din|orga]     new area in hub/ (opened with Obsidian)
+#   ./init.sh hub-area  <path> <de|en> [tech|din|orga]       new area in hub/ (opened with Obsidian)
 #   ./init.sh project   <path> <cpp|python|flutter|generic> new code project
 #   ./init.sh update    <path>                             push shared configs + Obsidian settings to an existing area/project
 #
@@ -30,7 +30,7 @@ fill() {
 
 copy_common() { for f in "$TPL"/common/.[!.]*; do copy "$f" "$1/"; done; }
 
-cmd_area() {
+cmd_hub_area() {
   local dest="${1:-}" lang="${2:-}" profile="${3:-}"
   [ -n "$dest" ] && [ -n "$lang" ] || usage
   [[ "$lang" =~ ^(de|en)$ ]] || die "language must be de or en"
@@ -38,13 +38,13 @@ cmd_area() {
   local name; name="$(basename "$dest")"
 
   mkdir -p "$dest/.obsidian"
-  for f in "$TPL"/area/.obsidian/*; do
+  for f in "$TPL"/hub-area/.obsidian/*; do
     case "$(basename "$f")" in workspace*.json) continue ;; esac
     copy "$f" "$dest/.obsidian/"
   done
-  copy "$TPL/area/_templates" "$dest/"
-  copy "$TPL/area/_task-notes" "$dest/"
-  [ -e "$dest/.gitignore" ] || cp "$TPL/area/.gitignore" "$dest/"
+  copy "$TPL/hub-area/_templates" "$dest/"
+  copy "$TPL/hub-area/_task-notes" "$dest/"
+  [ -e "$dest/.gitignore" ] || cp "$TPL/hub-area/.gitignore" "$dest/"
   copy_common "$dest"
 
   if [ -n "$profile" ]; then
@@ -65,7 +65,7 @@ cmd_area() {
       LANG_RULE="Everything in English" STYLE_RULE="Formatting follows \`STYLE.md\` in the workspace" LANG_NAME=English
   fi
   for f in README.md CLAUDE.md; do
-    if [ ! -e "$dest/$f" ]; then cp "$TPL/area/$f" "$dest/$f"; fill "$dest/$f" NAME="$name" "$@"; fi
+    if [ ! -e "$dest/$f" ]; then cp "$TPL/hub-area/$f" "$dest/$f"; fill "$dest/$f" NAME="$name" "$@"; fi
   done
   echo "Area '$name' ready in $dest – open it in Obsidian as a vault."
 }
@@ -111,7 +111,7 @@ cmd_workspace() {
   cp -rn "$TPL/workspace/." "$dest/"
   copy_common "$dest"
   [ -e "$dest/STYLE.md" ] || cp "$TPL/STYLE.md" "$dest/"
-  echo "Workspace ready in $dest. Next: ./init.sh area $dest/hub/<name> <de|en> [profile]"
+  echo "Workspace ready in $dest. Next: ./init.sh hub-area $dest/hub/<name> <de|en> [profile]"
 }
 
 # Obsidian files that are shared by all areas (plugin code + common settings).
@@ -123,14 +123,14 @@ cmd_update() {
   for f in "$TPL"/common/.[!.]*; do cp "$f" "$dest/"; done
   if [ -d "$dest/.obsidian" ]; then
     for f in "${SHARED_OBSIDIAN[@]}"; do
-      mkdir -p "$(dirname "$dest/.obsidian/$f")"; cp "$TPL/area/.obsidian/$f" "$dest/.obsidian/$f"
+      mkdir -p "$(dirname "$dest/.obsidian/$f")"; cp "$TPL/hub-area/.obsidian/$f" "$dest/.obsidian/$f"
     done
-    for p in "$TPL"/area/.obsidian/plugins/*/; do
+    for p in "$TPL"/hub-area/.obsidian/plugins/*/; do
       local n; n="$(basename "$p")"; mkdir -p "$dest/.obsidian/plugins/$n"
       for f in main.js manifest.json styles.css; do [ -e "$p$f" ] && cp "$p$f" "$dest/.obsidian/plugins/$n/"; done
       [ -e "$dest/.obsidian/plugins/$n/data.json" ] || { [ -e "$p/data.json" ] && cp "$p/data.json" "$dest/.obsidian/plugins/$n/"; }
     done
-    [ -e "$dest/.gitignore" ] && cp "$TPL/area/.gitignore" "$dest/.gitignore"
+    [ -e "$dest/.gitignore" ] && cp "$TPL/hub-area/.gitignore" "$dest/.gitignore"
     echo "Shared configs and Obsidian settings updated in $dest – restart Obsidian there."
   else
     echo "Shared configs updated in $dest."
@@ -139,7 +139,7 @@ cmd_update() {
 
 case "${1:-}" in
   workspace) shift; cmd_workspace "$@" ;;
-  area) shift; cmd_area "$@" ;;
+  hub-area) shift; cmd_hub_area "$@" ;;
   project) shift; cmd_project "$@" ;;
   update) shift; cmd_update "$@" ;;
   *) usage ;;
