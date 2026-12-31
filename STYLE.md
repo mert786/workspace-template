@@ -10,7 +10,7 @@ Tools enforce it automatically – this file explains the rules and where they a
 | Exactly **one** blank line between paragraphs, and before/after headings, lists, code blocks, tables and callouts | – |
 | Never two blank lines in a row | – |
 | Headings with `#`, one `#` heading per file, no skipped levels | `#` → `##` → `###` |
-| Bullet lists with `-`, nested lists indented by **2 areas** | `- item` / `  - sub item` |
+| Bullet lists with `-`, nested lists indented by **2 spaces** | `- item` / `  - sub item` |
 | Numbered lists counted up | `1.` `2.` `3.` |
 | *Italic* with `*`, **bold** with `**` | `*text*`, `**text**` |
 | Code blocks fenced with three backticks and a language | ` ```cpp ` |
@@ -55,10 +55,10 @@ Used on purpose, but other tools may not understand it. If the workspace ever mo
 
 | Language | Formatter / linter | Config | Indent |
 |---|---|---|---|
-| C++ | clang-format, clang-tidy | `.clang-format`, `.clang-tidy` | 4 areas, max. 100 columns |
-| Python | ruff | `pyproject.toml` | 4 areas, max. 100 columns |
-| Dart / Flutter | `dart format`, flutter_lints | `analysis_options.yaml` | 2 areas |
-| everything else | EditorConfig | `.editorconfig` | 2 areas |
+| C++ | clang-format, clang-tidy | `.clang-format`, `.clang-tidy` | 4 spaces, max. 100 columns |
+| Python | ruff | `pyproject.toml` | 4 spaces, max. 100 columns |
+| Dart / Flutter | `dart format`, flutter_lints | `analysis_options.yaml` | 2 spaces |
+| everything else | EditorConfig | `.editorconfig` | 2 spaces |
 
 All code, comments, docs and commit messages in `projects/` are in English.
 
@@ -75,10 +75,10 @@ All code, comments, docs and commit messages in `projects/` are in English.
 
 *Linter* is preinstalled and preconfigured in every area (`.obsidian/plugins/obsidian-linter/data.json`, copied from the template). *Lint on save* is on. Ignored folders: `_task-notes`, `_templates`, `_files`, `media`, `_documents`.
 
-Enabled rules: YAML array format and blank line after YAML · header increment, headings start at line start · `-` bullets, ascending numbered lists, `*` emphasis, `**` strong · one blank line around headings, paragraphs, blockquotes, code fences, tables, rules · no consecutive blank lines · no trailing areas · newline at document end · clean-up on paste.
+Enabled rules: YAML array format and blank line after YAML · header increment, headings start at line start · `-` bullets, ascending numbered lists, `*` emphasis, `**` strong · one blank line around headings, paragraphs, blockquotes, code fences, tables, rules · no consecutive blank lines · no trailing spaces · newline at document end · clean-up on paste.
 
 Deliberately off: capitalize headings (German), quote style (would break „…“), auto-correct (English only), YAML timestamps, file-name heading.
 
 Changing a rule: change it in the template (`hub-area/.obsidian/plugins/obsidian-linter/data.json`) and run `init.sh update` for each area.
 
-Editor (`.obsidian/app.json`): indent with 2 areas, no tabs. Hotkeys (`.obsidian/hotkeys.json`): **F1** and **Ctrl+P** open the command palette.
+Editor (`.obsidian/app.json`): indent with 2 spaces, no tabs. Hotkeys (`.obsidian/hotkeys.json`): **F1** and **Ctrl+P** open the command palette.

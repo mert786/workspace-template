@@ -1,0 +1,5 @@
+{
+  "permissions": {
+    "deny": ["Read(./hub/self-orga/_documents/**)"]
+  }
+}
