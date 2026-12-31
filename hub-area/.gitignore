@@ -1,9 +1,11 @@
 # Large files – stay next to their notes in a `_files/` folder, backed up to the NAS, not to GitHub
 _files/
-media/*
 _documents/*
 !_documents/README.md
-!media/README.md
+# media/: files stay out of Git, but notes in it (README, design kit …) are tracked
+media/**
+!media/**/
+!media/**/*.md
 
 # Safety net: video/audio never go to Git, wherever they are
 *.mp4

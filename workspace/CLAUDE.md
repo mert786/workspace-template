@@ -20,6 +20,7 @@ Starting here (workspace root) is for cross-area work and organization.
 ## Rules (apply everywhere)
 
 - **Folder names are always English** (lowercase, kebab-case).
+- **Never spaces in file or folder names** – use `_` in file names (`01_Einleitung.md`).
 - Note language: `projects/` and `hub/tech-stack` → English; `hub/ad-din` and `hub/self-orga` → German.
 - **One place per thing:** notes in an area, code in a repo, every document exists exactly once. Never copy – link.
 - Large files (PDFs, books, audio, video, slides) live next to their notes in a `_files/` subfolder (e.g. `lessons/tehzibullisan/_files/`); media without a topic in `hub/ad-din/media/`; personal documents in `hub/self-orga/_documents/`. All git-ignored, backed up to the NAS. Never create a separate parallel tree for files.

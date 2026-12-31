@@ -1,9 +1,12 @@
 ---
 type: werk
+titel_ar:
 autor:
-quelle:
-sprachen: [de, tr]
+quellsprache: ar
+sprachen: [de]
+kurzname:
 status: in-arbeit
+themen: []
 tags: []
 ---
 
@@ -13,6 +16,26 @@ tags: []
 
 ## Kapitel
 
-| Kapitel | Status |
-|---|---|
-| 01 | ki-entwurf |
+```base
+filters:
+  and:
+    - type == "kapitel"
+    - file.folder == this.file.folder
+views:
+  - type: table
+    name: Kapitel
+    order:
+      - file.name
+      - status
+      - themen
+    sort:
+      - property: nr
+        direction: ASC
+```
+
+## Versionen
+
+Wird vom Export-Skript ergänzt.
+
+| Version | Datum | Art | Git-Stand |
+|---|---|---|---|

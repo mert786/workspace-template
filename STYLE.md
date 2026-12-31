@@ -25,8 +25,8 @@ Tools enforce it automatically – this file explains the rules and where they a
 
 ### File and folder names
 
-- Folders: English, lowercase, kebab-case (`youth-meeting`, `property-tax`).
-- Note file names follow the language of the area; language versions end with ` (DE)` / ` (TR)`.
+- **No spaces in any file or folder name.** Folders: English, lowercase, kebab-case (`youth-meeting`, `property-tax`). Files: `_` instead of spaces (`01_Einleitung.md`, `Die_Stufe_des_Iḥsān.md`).
+- Note file names follow the language of the area; language versions end with `_DE` / `_TR`.
 - Documents: `YYYY-MM-DD_Description.pdf`.
 
 ### Large files

@@ -1,0 +1,20 @@
+/* Translation callouts: [!ar] Arabic source (right to left), [!tr] Turkish, [!frage] open question */
+.callout[data-callout="ar"] {
+  --callout-color: 20, 110, 100;
+  --callout-icon: lucide-book-open;
+}
+.callout[data-callout="ar"] .callout-content {
+  direction: rtl;
+  text-align: right;
+  font-family: "Sakkal Majalla", "Traditional Arabic", "Amiri", serif;
+  font-size: 1.4em;
+  line-height: 1.9;
+}
+.callout[data-callout="tr"] {
+  --callout-color: 170, 60, 60;
+  --callout-icon: lucide-languages;
+}
+.callout[data-callout="frage"] {
+  --callout-color: 220, 130, 0;
+  --callout-icon: lucide-circle-help;
+}

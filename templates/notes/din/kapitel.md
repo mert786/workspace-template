@@ -1,18 +1,19 @@
 ---
 type: kapitel
 werk:
+nr:
 status: ki-entwurf
 quelle:
+seiten:
+themen: []
+koran: []
+personen: []
 tags: []
 ---
 
 # {{title}}
 
-### Absatz 1 ^p1
-
-> [!quote] AR
+> [!ar]- S. 1
 > …
 
-**DE:** …
-
-**TR:** …
+… ^p1

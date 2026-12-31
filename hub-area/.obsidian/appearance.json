@@ -2,5 +2,8 @@
   "cssTheme": "",
   "accentColor": "",
   "showViewHeader": true,
-  "showRibbon": true
+  "showRibbon": true,
+  "enabledCssSnippets": [
+    "arabisch"
+  ]
 }
